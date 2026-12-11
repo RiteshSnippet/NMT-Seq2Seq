@@ -223,6 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-evaluation_results/
+evaluation_results/test_predictions.csv
 models/
 training_logs/
